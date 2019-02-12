@@ -1,5 +1,5 @@
 This is the architecture for the shopping cart app:
-![Product Architecture Diagram](/images/Shopping-Cart-Example-Architecture.png)
+![Product Architecture Diagram](https://github.com/toddwseattle/new-shopping-cart/wiki//images/Shopping-Cart-Example-Architecture.png)
 
 | Item                                               | Description                                                                                                                                  |
 | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
